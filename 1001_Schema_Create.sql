@@ -1,0 +1,19 @@
+CREATE SCHEMA attendance_db AUTHORIZATION postgres;
+
+CREATE SCHEMA auth_db AUTHORIZATION postgres;
+
+CREATE SCHEMA finance_db AUTHORIZATION postgres;
+
+CREATE SCHEMA hr_db AUTHORIZATION postgres;
+
+CREATE SCHEMA leave_db AUTHORIZATION postgres;
+
+CREATE SCHEMA payroll_db AUTHORIZATION postgres;
+
+CREATE SCHEMA project_db AUTHORIZATION postgres;
+
+CREATE SCHEMA saas_db AUTHORIZATION postgres;
+
+CREATE SCHEMA timesheet_db AUTHORIZATION postgres;
+
+CREATE SCHEMA workflow_db AUTHORIZATION postgres;
